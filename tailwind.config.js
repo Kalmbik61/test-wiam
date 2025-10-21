@@ -8,27 +8,15 @@ export default {
     extend: {
       colors: {
         primary: {
-          DEFAULT: '#3b82f6',
-          dark: '#2563eb',
-          light: '#60a5fa',
+          DEFAULT: '#6366f1',
+          hover: '#4f46e5',
+          active: '#4338ca',
         },
         secondary: {
-          DEFAULT: '#10b981',
-          dark: '#059669',
-          light: '#34d399',
+          DEFAULT: '#64748b',
+          hover: '#475569',
         },
-        danger: {
-          DEFAULT: '#ef4444',
-          dark: '#dc2626',
-          light: '#f87171',
-        }
       },
-      fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
-      },
-      spacing: {
-        '128': '32rem',
-      }
     },
   },
   plugins: [],
